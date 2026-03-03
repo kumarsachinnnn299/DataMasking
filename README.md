@@ -52,7 +52,7 @@ API Response:
 
 ### 2✅ Masking Enabled (`masking.enabled=true`)
 
-application.properties`:
+`application.properties`:
 
 ```declarative
 masking.enabled=true
