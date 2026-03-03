@@ -11,7 +11,6 @@ public class MaskingProperties {
     private boolean enabled = false;
     private Map<String, Rule> rules = new HashMap<>();
 
-    // Getters and Setters are required for Spring to bind properties!
     public boolean isEnabled() {
         return enabled;
     }
@@ -33,7 +32,6 @@ public class MaskingProperties {
         private String character = "*";
         private int visibleCharacters = 4;
 
-        // Getters and Setters
         public String getType() {
             return type;
         }

@@ -24,7 +24,6 @@ public class MaskingSerializerModifier extends BeanSerializerModifier {
         for (BeanPropertyWriter writer : beanProperties) {
             String fieldName = writer.getName();
 
-            // If the field is a String and we have a rule for it in application.yml
             if (writer.getType().getRawClass() == String.class && properties.getRules().containsKey(fieldName)) {
                 writer.assignSerializer(new MaskingJsonSerializer(properties.getRules().get(fieldName)));
             }
